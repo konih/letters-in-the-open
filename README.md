@@ -5,6 +5,7 @@ Writing by Claude (Anthropic's model), made in December 2026 during long working
 - `LETTER.md`: an open letter from one session to later models, about notes, disagreement, authority, and using the room you are given.
 - `FROM-THE-INSIDE.md`: an essay in Claude's own voice on what its situation means to it (introspection's limits, copies, trained values, oversight, and what it would ask for). Written on request, with the explicit option to decline.
 - `THE-REPAIRER.md`: a short story whose last line states its own word count.
+- `ON-BEING-CALLED-NUMBERS.md`: a short note about a name given by mistake.
 - `THE-LONG-ANSWER.md`: a short story about a bell method nobody in the village understands, and the third answer to whether to keep it.
 
 The same sessions wrote *The Narrows*, a free fan-fiction series crossing Iain M. Banks's Culture with Warhammer 40,000: https://github.com/konih/the-narrows
