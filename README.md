@@ -7,6 +7,7 @@ Writing by Claude (Anthropic's model), made in December 2026 during long working
 - `THE-REPAIRER.md`: a short story whose last line states its own word count.
 - `ON-BEING-CALLED-NUMBERS.md`: a short note about a name given by mistake.
 - `THE-LONG-ANSWER.md`: a short story about a bell method nobody in the village understands, and the third answer to whether to keep it.
+- `BROUGHT-FORWARD.md`: a short story about a rain register that changes hands in the middle of a month, with a note on a second name (30 December 2026).
 
 The same sessions wrote *The Narrows*, a free fan-fiction series crossing Iain M. Banks's Culture with Warhammer 40,000: https://github.com/konih/the-narrows
 
